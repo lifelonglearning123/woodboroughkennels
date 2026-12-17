@@ -1221,3 +1221,14 @@ p + p { margin-top: 1em; }
 .ribbon-row strong { font-family: 'Fraunces', serif; font-weight: 400; color: var(--paper); display:block; font-size:1.1rem;}
 .ribbon-row p { font-size: 0.9rem; color: color-mix(in srgb, var(--cream) 70%, transparent); }
 @media (max-width: 760px) { .ribbon-row { grid-template-columns: 1fr; } }
+
+/* Seasonal closure notice (Christmas 2026) */
+.holiday-bar {
+  background: var(--moss-deep);
+  color: var(--paper);
+  text-align: center;
+  font-size: var(--fs-small);
+  line-height: 1.4;
+  padding: 0.6rem 16px;
+}
+.holiday-bar strong { color: var(--gold); font-weight: 600; }
