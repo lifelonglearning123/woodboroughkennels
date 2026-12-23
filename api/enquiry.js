@@ -49,11 +49,16 @@ const NOTE_ROWS = [
   ['Returning client', 'returning']
 ];
 
+/* Dates arrive as ISO yyyy-mm-dd; people read them as dd/mm/yyyy. */
+function ukDate(value) {
+  return value.replace(/^(\d{4})-(\d{2})-(\d{2})$/, '$3/$2/$1');
+}
+
 function buildNote(data, stamp) {
   const lines = ['Website enquiry — ' + stamp, ''];
 
   for (const [label, field] of NOTE_ROWS) {
-    const value = clean(data[field]);
+    const value = ukDate(clean(data[field]));
     if (value) lines.push(label + ': ' + value);
   }
 
